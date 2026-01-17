@@ -1,0 +1,700 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: #ffefe7;
+    color: #00265b;
+    overflow-x: hidden;
+}
+
+
+.logo {
+    position: absolute;
+    top: 25px;
+    left: 50px;
+    z-index: 10;
+}
+
+.logo img {
+    width: 220px;
+    height: auto;
+}
+
+.Bottons {
+    position: absolute;
+    bottom: 100px;
+    left: 170px;
+    z-index: 10px;
+    top: 600px;
+}
+
+.Bottons ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.Bottons ul li a {
+    display: inline-block;
+    padding: 20px 50px;
+    background: #6e427b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: 600px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: medium;
+}
+
+.Bottons ul li a:hover {
+    background: #5a3564;
+    transform: translateY(-2px);
+}
+
+
+.image {
+    position: absolute;
+    top: 50%;
+    right: 8%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.image img {
+    width: 700px;
+    height: auto;
+}
+
+.stars {
+    display: none;
+}
+
+.navbar {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    z-index: 10;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+
+.navbar ul li a {
+    color: #00265b;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bolder;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #829648;
+}
+
+.navbar ul li.contactus a {
+    background: #6e427b;
+    color: #ffffff;
+    padding: 14px 32px;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+.navbar ul li.contactus a:hover {
+    background: #5a3564;
+}
+
+.heading {
+    position: absolute;
+    left: 170px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    max-width: 45%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.heading h1 {
+    font-size: 150px;
+    font-weight: 700;
+    letter-spacing: 0px;
+    margin-bottom: 25px;
+    color: #00265b;
+    line-height: 0.95;
+}
+
+.heading p {
+    font-size: 24px;
+    font-weight: 500;
+    color: #00265b;
+    line-height: 1.5;
+}
+
+.image2 {
+    position: absolute;
+    top: 85%;
+    left: 80px;
+}
+
+.image2 img {
+    width: 840px;
+    height: auto;
+}
+
+.txt2 {
+    position: absolute;
+    top: 110%;
+    left: 1000px;
+}
+
+.txt2 h1 {
+    font-size: 100px;
+    font-weight: 700;
+    letter-spacing: 0px;
+    margin-bottom: 25px;
+    color: #00265b;
+    line-height: 0.95;
+}
+
+.txt2 p {
+    font-size: 30px;
+    font-weight: 400;
+    color: #00265b;
+    line-height: 1.5;
+}
+
+.btn2 {
+    position: absolute;
+    bottom: 100px;
+    left: 1000px;
+    z-index: 10;
+    top: 135%;
+}
+
+.btn2 ul {
+    list-style: none; /* Add this to remove the bullet point */
+}
+
+.btn2 ul li a {
+    display: inline-block;
+    padding: 20px 50px;
+    background: #6e427b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: medium;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.btn2 ul li a:hover {
+    background: #5a3564;
+    transform: translateY(-2px);
+}
+
+.page3 {
+    display: none;
+}
+
+.Page4 {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 50px;
+    position: absolute;
+    top: 185%;
+    left: 100px;
+}
+
+
+.text4 {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.text4 h1 {
+    font-size: 70px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #00265b;
+    letter-spacing: 3px;
+    text-align: left;
+}
+
+.text4 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.text4 ul li {
+    font-size: 26px;
+    font-weight: 600;
+    color: #00265b;
+    padding: 18px 40px;
+    background: rgba(110, 66, 123, 0.1);
+    border-radius: 8px;
+    border-left: 5px solid #829648;
+    transition: all 0.3s ease;
+}
+
+
+.text4 ul li:hover {
+    background: rgba(110, 66, 123, 0.15);
+    transform: translateX(10px);
+    border-left-color: #6e427b;
+}
+
+.image4 {
+    position: absolute;
+    top: 195%;
+    left: 850px;
+}
+
+.image4 img {
+    width: 800px;
+    height: auto;
+}
+
+
+.btn4 {
+    position: absolute;
+    top: 278%;
+    left: 155px;
+}
+
+.btn4 ul {
+    list-style: none; /* Add this to remove the bullet point */
+}
+
+.btn4 ul li a {
+    display: inline-block;
+    padding: 20px 50px;
+    background: #6e427b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: medium;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.btn4 ul li a:hover {
+    background: #5a3564;
+    transform: translateY(-2px);
+}
+.footer {
+    width: 100%;
+    margin-top: 2900px;
+    padding: 30px 0; /* Reduced from 50px to 30px */
+    background: #6e427b;
+}
+
+.footer footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 60px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer .footer-logo {
+    width: 200px;
+    height: auto;
+}
+
+.footer ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.footer ul li a {
+    color: #ffefe7;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.footer ul li a:hover {
+    color: #829648;
+}
+
+.footer ul li.contactus a {
+    background: #ffefe7;
+    color: #6e427b;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.footer ul li.contactus a:hover {
+    background: #829648;
+    color: #ffefe7;
+}
+
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+
+@media (max-width: 1024px) {
+    .logo {
+        left: 20px;
+    }
+    .logo img {
+        width: 180px;
+    }
+    .navbar {
+        right: 20px;
+    }
+    .navbar ul {
+        gap: 20px;
+    }
+    .navbar ul li a {
+        font-size: 14px;
+    }
+    .navbar ul li.contactus a {
+        padding: 10px 24px;
+        font-size: 12px;
+    }
+    .heading {
+        left: 20px;
+        max-width: 50%;
+    }
+    .heading h1 {
+        font-size: 100px;
+    }
+    .heading p {
+        font-size: 20px;
+    }
+    .image {
+        right: 5%;
+    }
+    .image img {
+        width: calc(45vw - 20px);
+    }
+    .Bottons {
+        left: 20px;
+        top: 500px;
+    }
+    .Bottons ul li a {
+        padding: 15px 40px;
+        font-size: small;
+    }
+    .image2 {
+        left: 20px;
+        top: 80%;
+    }
+    .image2 img {
+        width: 600px;
+    }
+    .txt2 {
+        left: 550px;
+        top: 105%;
+    }
+    .txt2 h1 {
+        font-size: 70px;
+    }
+    .txt2 p {
+        font-size: 24px;
+    }
+    .btn2 {
+        left: 550px;
+        top: 130%;
+    }
+    .btn2 ul li a {
+        padding: 15px 40px;
+        font-size: small;
+    }
+    .Page4 {
+        top: 180%;
+        left: 20px;
+        padding: 60px 30px;
+    }
+    .text4 h1 {
+        font-size: 50px;
+        margin-bottom: 30px;
+    }
+    .text4 ul li {
+        font-size: 20px;
+        padding: 14px 30px;
+    }
+    .image4 {
+        top: 190%;
+        left: 500px;
+    }
+    .image4 img {
+        width: 500px;
+    }
+    .btn4 {
+        top: 270%;
+        left: 20px;
+    }
+    .btn4 ul li a {
+        padding: 15px 40px;
+        font-size: small;
+    }
+    .footer {
+        margin-top: 2500px;
+    }
+    .footer footer {
+        padding: 0 30px;
+        gap: 30px;
+    }
+    .footer .footer-logo {
+        width: 160px;
+    }
+    .footer ul {
+        gap: 20px;
+    }
+    .footer ul li a {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    .footer ul li.contactus a {
+        padding: 10px 24px;
+    }
+}
+
+/* Mobile devices (max-width: 768px) */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+    .logo {
+        top: 15px;
+        left: 15px;
+    }
+    .logo img {
+        width: 140px;
+    }
+    .navbar {
+        top: 20px;
+        right: 15px;
+    }
+    .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-end;
+    }
+    .navbar ul li a {
+        font-size: 12px;
+    }
+    .navbar ul li.contactus a {
+        padding: 8px 20px;
+        font-size: 10px;
+    }
+    .heading {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        max-width: 100%;
+        padding: 100px 15px 20px;
+        text-align: center;
+    }
+    .heading h1 {
+        font-size: 60px;
+    }
+    .heading p {
+        font-size: 18px;
+    }
+    .image {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        text-align: center;
+        margin: 20px auto;
+    }
+    .image img {
+        width: 100%;
+        max-width: 400px;
+    }
+    .Bottons {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        top: auto;
+        text-align: center;
+        margin: 20px 0;
+    }
+    .Bottons ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .Bottons ul li a {
+        padding: 12px 30px;
+        font-size: small;
+    }
+    .image2 {
+        position: relative;
+        top: auto;
+        left: auto;
+        text-align: center;
+        margin: 20px auto;
+    }
+    .image2 img {
+        width: 100%;
+        max-width: 500px;
+    }
+    .txt2 {
+        position: relative;
+        top: auto;
+        left: auto;
+        padding: 0 15px;
+        text-align: center;
+    }
+    .txt2 h1 {
+        font-size: 50px;
+    }
+    .txt2 p {
+        font-size: 20px;
+    }
+    .btn2 {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        top: auto;
+        text-align: center;
+        margin: 20px 0;
+    }
+    .btn2 ul li a {
+        padding: 12px 30px;
+        font-size: small;
+    }
+    .Page4 {
+        position: relative;
+        top: auto;
+        left: auto;
+        min-height: auto;
+        padding: 40px 15px;
+        justify-content: flex-start;
+    }
+    .text4 {
+        text-align: left;
+        margin-bottom: 40px;
+    }
+    .text4 h1 {
+        font-size: 40px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .text4 ul {
+        align-items: center;
+        gap: 15px;
+    }
+    .text4 ul li {
+        font-size: 18px;
+        padding: 12px 20px;
+        text-align: center;
+    }
+    .image4 {
+        position: relative;
+        top: auto;
+        left: auto;
+        text-align: center;
+        margin: 20px auto;
+    }
+    .image4 img {
+        width: 100%;
+        max-width: 400px;
+    }
+    .btn4 {
+        position: relative;
+        top: auto;
+        left: auto;
+        text-align: center;
+        margin: 20px 0;
+    }
+    .btn4 ul li a {
+        padding: 12px 30px;
+        font-size: small;
+    }
+    .footer {
+        margin-top: 0; /* Remove fixed margin-top as positions are now relative */
+        padding: 20px 0;
+    }
+    .footer footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+        gap: 20px;
+    }
+    .footer .footer-logo {
+        width: 140px;
+    }
+    .footer ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+    }
+    .footer ul li a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    .footer ul li.contactus a {
+        padding: 8px 20px;
+    }
+}
+
+/* Extra small mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .heading h1 {
+        font-size: 40px;
+    }
+    .heading p {
+        font-size: 16px;
+    }
+    .txt2 h1 {
+        font-size: 35px;
+    }
+    .txt2 p {
+        font-size: 18px;
+    }
+    .text4 h1 {
+        font-size: 30px;
+    }
+    .text4 ul li {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+    .navbar ul {
+        gap: 10px;
+    }
+    .navbar ul li a {
+        font-size: 10px;
+    }
+    .Bottons ul li a, .btn2 ul li a, .btn4 ul li a {
+        padding: 10px 20px;
+        font-size: x-small;
+    }
+}
